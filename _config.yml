@@ -1,0 +1,8 @@
+title: AM-Studios
+description: Apps for Android
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
