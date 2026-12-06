@@ -19,7 +19,8 @@ German, made by AM-Studios (application id `io.github.am_studios_org.deutsch`).
 - Dackel has no account, and AM-Studios runs no servers: we receive none of your data.
 - Your progress, rewards and settings stay on your phone.
 - The free app shows ads from Google AdMob, which collects some data from the phone to show them.
-  In the EEA, the UK and Switzerland, you choose first.
+  In the EEA, the UK and Switzerland, you choose first; in US states with a privacy law, you can opt
+  out.
 - Premium is bought through Google Play, which handles the payment; we never see it.
 
 ## What stays on your phone
@@ -65,6 +66,9 @@ Your choices:
 
 - **In the EEA, the UK and Switzerland**, Google's consent form asks you before the first ad is
   requested, and ads follow your answer. Settings, then "Ad privacy choices", lets you change it.
+- **In US states with a privacy law**, such as California, Settings, then "Ad privacy choices",
+  lets you opt out of the sale or sharing of your personal information for ads, as those laws
+  define them.
 - **On any phone**, you can delete or reset your advertising ID in Android's settings, under
   Privacy, then Ads (or Google, then Ads, on some phones).
 - **With Premium**, the app shows no ads and no longer starts Google AdMob.
