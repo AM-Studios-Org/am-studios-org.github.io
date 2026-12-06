@@ -9,4 +9,4 @@ title: AM-Studios
 
 | App | Privacy policy |
 | --- | --- |
-| Deutsch, for learning German | [Deutsch: privacy policy](deutsch/privacy-policy/) |
+| Dackel, for learning German | [Dackel: privacy policy](deutsch/privacy-policy/) |

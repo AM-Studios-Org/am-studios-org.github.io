@@ -1,22 +1,22 @@
 ---
 layout: default
-title: "Deutsch: privacy policy"
+title: "Dackel: privacy policy"
 permalink: /deutsch/privacy-policy/
 ---
 
 <!-- The privacy policy, for learners: published as it stands at https://am-studios-org.github.io/deutsch/privacy-policy/ (see building-and-releasing.md, "The privacy policy"). -->
 
-# Deutsch: privacy policy
+# Dackel: privacy policy
 
-Effective: **5 December 2026.**
+Effective: **6 December 2026.**
 
-**Deutsch keeps your learning on your phone and sends it nowhere; only Google's ads and Google
-Play's purchases use data, under Google's own policies.** Deutsch is an Android app for learning
+**Dackel keeps your learning on your phone and sends it nowhere; only Google's ads and Google
+Play's purchases use data, under Google's own policies.** Dackel is an Android app for learning
 German, made by AM-Studios (application id `io.github.am_studios_org.deutsch`).
 
 ## In short
 
-- Deutsch has no account, and AM-Studios runs no servers: we receive none of your data.
+- Dackel has no account, and AM-Studios runs no servers: we receive none of your data.
 - Your progress, rewards and settings stay on your phone.
 - The free app shows ads from Google AdMob, which collects some data from the phone to show them.
   In the EEA, the UK and Switzerland, you choose first.
@@ -33,13 +33,13 @@ German, made by AM-Studios (application id `io.github.am_studios_org.deutsch`).
 | Your voice in mock exams | recorded on the phone so you can listen back, and deleted when the exam ends |
 | Daily reminders | set on the phone, only if you turn them on |
 
-The phone's speech recognition is a service of the phone, usually Google's. Deutsch asks it to work
+The phone's speech recognition is a service of the phone, usually Google's. Dackel asks it to work
 on the phone itself; on some phones it needs a connection and sends the audio to its provider, under
 that provider's privacy policy.
 
 ## What we collect
 
-**Nothing.** Deutsch contains no analytics and no tracking of our own, and asks for no name, email
+**Nothing.** Dackel contains no analytics and no tracking of our own, and asks for no name, email
 address or location.
 
 If you allowed Android to share usage and diagnostics, Google Play may send us statistics and crash
@@ -59,7 +59,7 @@ partners may collect:
 Google uses this data as [Google's privacy policy](https://policies.google.com/privacy) and
 [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
 say, and keeps it as [Google's retention policy](https://policies.google.com/technologies/retention) says.
-Ads in Deutsch are limited to those rated for teenagers.
+Ads in Dackel are limited to those rated for teenagers.
 
 Your choices:
 
@@ -72,7 +72,7 @@ Your choices:
 ## Purchases: Google Play
 
 **Premium is bought through Google Play, which takes the payment and keeps the purchase with your
-Google account.** Deutsch learns only whether Premium was bought; we never see your name, your
+Google account.** Dackel learns only whether Premium was bought; we never see your name, your
 email address or how you paid. Google Play uses this data as
 [Google's privacy policy](https://policies.google.com/privacy) says.
 
@@ -96,13 +96,13 @@ email address or how you paid. Google Play uses this data as
 | To delete | Do this |
 | --- | --- |
 | Your progress and rewards | Settings, then "Reset progress"; Premium and your settings stay |
-| Everything the app stored on the phone | uninstall Deutsch |
+| Everything the app stored on the phone | uninstall Dackel |
 | The copy in your phone's backup | manage your phone's backups in your Google account |
 | What Google collected for ads | as [Google's privacy policy](https://policies.google.com/privacy) says |
 
 ## Children
 
-**Deutsch is meant for learners aged 13 and over.** It is not directed at children under 13, and we
+**Dackel is meant for learners aged 13 and over.** It is not directed at children under 13, and we
 knowingly collect no personal information from anyone. If you think a child's data reached Google
 through the app, write to us and we will help.
 
