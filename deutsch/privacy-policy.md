@@ -8,7 +8,7 @@ permalink: /deutsch/privacy-policy/
 
 # Dackel: privacy policy
 
-Effective: **6 December 2026.**
+Effective: **8 December 2026.**
 
 **Dackel keeps your learning on your phone and sends it nowhere; only Google's ads and Google
 Play's purchases use data, under Google's own policies.** Dackel is an Android app for learning
@@ -33,6 +33,8 @@ German, made by AM-Studios (application id `io.github.am_studios_org.deutsch`).
 | Your voice in speaking exercises | heard only while you hold the speak button, passed to the phone's speech recognition to be turned into text, and never stored |
 | Your voice in mock exams | recorded on the phone so you can listen back, and deleted when the exam ends |
 | Daily reminders | set on the phone, only if you turn them on |
+| The home-screen widget | shows your streak, your daily goal and a word on your home screen, only if you add it |
+| Sharing a milestone | only when you tap Share: a picture of the milestone and a link to the app go to the app you choose, and nothing else |
 
 The phone's speech recognition is a service of the phone, usually Google's. Dackel asks it to work
 on the phone itself; on some phones it needs a connection and sends the audio to its provider, under
